@@ -1,12 +1,29 @@
 # Opportunity Radar
 
-[![Python](https://img.shields.io/badge/python-3.12%2B-blue?logo=python)](https://python.org)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.136%2B-009688?logo=fastapi)](https://fastapi.tiangolo.com)
-[![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0-orange)](https://sqlalchemy.org)
 [![CI](https://github.com/marcoslozina/opportunity-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/marcoslozina/opportunity-radar/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776AB?logo=python&logoColor=white)
+![Status: not deployed](https://img.shields.io/badge/status-built%2C%20not%20deployed-lightgrey)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0%20async-D71F00)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-API-D97757?logo=anthropic&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
 AI-powered opportunity scoring engine for creators and indie makers. Analyzes trends, competition, frustration signals, and monetization intent across 6 data sources to surface the highest-potential topics — delivered as a weekly briefing with concrete, executable actions.
+
+### At a glance
+
+| | |
+|---|---|
+| **For** | Creators and indie makers deciding what to build or write about |
+| **Collects** | Signals from 6 sources: Hacker News, Reddit, Google Trends, YouTube, SerpAPI, Product Hunt |
+| **Scores** | Every topic on 5 weighted dimensions, in four modes (`content`, `product`, `real_estate`, `esg_intelligence`) |
+| **Delivers** | A weekly ranked briefing, with one concrete action per opportunity written by Claude |
+| **Built for SaaS** | Multi-tenant API keys, tier-based quotas, rate limiting, alerts, Lemon Squeezy billing |
 
 ---
 
@@ -277,13 +294,8 @@ Feed items:
 
 ## Status
 
-| Component | Status |
-|-----------|--------|
-| Content pipeline | Production |
-| Product discovery pipeline | Production |
-| Alert rules (webhook + email) | Production |
-| Billing (Lemon Squeezy) | Production |
-| ContentForge feed | Production |
-| Dashboard (Streamlit) | Production |
-| Multi-tenant API keys | Production |
-| Tier-based quota | Production |
+Built; **not deployed**. Every component in [Features](#features) is implemented, including billing with Lemon Squeezy, but there is no public instance. [`GOLIVE.md`](GOLIVE.md) has the deploy checklist (in Spanish).
+
+## License
+
+MIT. See [LICENSE](LICENSE).
